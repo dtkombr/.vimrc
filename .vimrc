@@ -1,3 +1,17 @@
-" kombr's simple and minimal .vimrc file, for copying to other devices and sharing
+" --- GENERAL CONFIG ---
+set number          " Show numbers for each line
+set showmatch       " Highlight matching brackets
+set hlsearch        " Highlight matches as you type
+set wildmenu        " Enable enchanced command-line tab completion
 
-" ... i'm not at the device with the file right now, so it's gott await sorry
+" --- TEXT ---
+set expandtab       " Converts tabs to spaces
+set shiftwidth=4    " Number of spaces for auto-indentation
+set tabstop=4       " Number of spaces a tab counts for
+set autoindent      " Copy indent from current line when starting
+
+" --- UI AND VISUALS ---
+syntax on           " Enable syntax highlighting
+set showmode        " Show current mode
+set ruler           " Show cursor coordinates
+colorscheme default " Set vim colorscheme
