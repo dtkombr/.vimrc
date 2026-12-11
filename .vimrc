@@ -3,6 +3,7 @@ set number          " Show numbers for each line
 set showmatch       " Highlight matching brackets
 set hlsearch        " Highlight matches as you type
 set wildmenu        " Enable enchanced command-line tab completion
+set mouse=a         " Enable mouse support with all features
 
 " --- TEXT ---
 set expandtab       " Converts tabs to spaces
